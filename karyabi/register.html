@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <title>فرم ثبت نام</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="job search website" />
+    <meta name="keywords" content="job,skills,employer" />
+    <meta name="author" content="Mehrshad Doostmohammadi" />
+    <link rel="stylesheet" href="css/register.css" />
+  </head>
+  <body>
+    <h1>فرم ثبت نام در سایت کاریابی</h1>
+    <form method="post">
+      <fieldset>
+        <legend>مشخصات فردی</legend>
+        <div>
+          <label for="name">نام: </label>
+          <input name="name" />
+        </div>
+        <div>
+          <label for="last name">نام خانوادگی: </label>
+          <input name="last name" />
+        </div>
+        <div>
+          <label for="name father">نام پدر: </label>
+          <input name="name father" />
+        </div>
+        <div>
+          <label for="gender">جنسیت: </label>
+          <label for="gender">آقا</label>
+          <input type="radio" value="1" name="gender" />
+          <label for="gender">خانم</label>
+          <input type="radio" value="2" name="gender" />
+        </div>
+        <div>
+          <label for="marital status">وضعیت تاهل: </label>
+          <label for="marital status">مجرد</label>
+          <input type="radio" value="1" name="marital status" />
+          <label for="marital status">متاهل</label>
+          <input type="radio" value="2" name="marital status" />
+        </div>
+        <div>
+          <label for="birthday">تاریخ تولد: </label>
+          <input type="date" name="birthday" />
+        </div>
+        <div>
+          <label for="num">کد ملی: </label>
+          <input name="national Code" />
+        </div>
+        <div>
+          <label for="num">شماره موبایل: </label>
+          <input
+            type="tel"
+            name="phone number"
+            placeholder="مثال:09101234567"
+          />
+        </div>
+        <div>
+          <label for="email">آدرس ایمیل: </label>
+          <input
+            type="email"
+            name="email address"
+            placeholder="gmail.com@..."
+          />
+        </div>
+        <div>
+          <label for state>استان: </label>
+          <input list="state" name="state" placeholder="لطفا انتخاب کنید" />
+          <datalist id="state">
+            <option value="اراک"></option>
+            <option value="اردبیل"></option>
+            <option value="ارومیه"></option>
+            <option value="اصفهان"></option>
+            <option value="اهواز"></option>
+            <option value="ایلام"></option>
+            <option value="بجنورد"></option>
+            <option value="بندرعباس"></option>
+            <option value="بوشهر"></option>
+            <option value="بیرجند"></option>
+            <option value="تبریز"></option>
+            <option value="تهران"></option>
+            <option value="خرم آباد"></option>
+            <option value="رشت"></option>
+            <option value="زاهدان"></option>
+            <option value="زنجان"></option>
+            <option value="ساری"></option>
+            <option value="سمنان"></option>
+            <option value="سنندج"></option>
+            <option value="شهرکرد"></option>
+            <option value="شیراز"></option>
+            <option value="قزوین"></option>
+            <option value="قم"></option>
+            <option value="کرج"></option>
+            <option value="کرمان"></option>
+            <option value="کرمانشاه"></option>
+            <option value="گرگان"></option>
+            <option value="مشهد"></option>
+            <option value="همدان"></option>
+            <option value="یاسوج"></option>
+            <option value="یزد"></option>
+          </datalist>
+        </div>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>عکس پروفایل</legend>
+        <div>
+          <input type="file" name="profile" value="file" />
+        </div>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>سوابق کاری</legend>
+        <div>
+          <label for="resume">نوع کار: </label>
+          <input type="text" name="resume" />
+        </div>
+        <div>
+          <label for="resume">سمت: </label>
+          <input type="text" name="resume" />
+        </div>
+        <div>
+          <label for="resume">مدت سابقه کار: </label>
+          <input type="text" name="resume" />
+        </div>
+        <div>
+          <label for="resume">آدرس و شماره ثابت محل کار: </label>
+          <br />
+          <input
+            type="text"
+            name="resume"
+            placeholder="لطفا آدرس را وارد کنید"
+          />
+          <input
+            type="tell"
+            name="resume"
+            placeholder="لطفا شماره ثابت را وارد کنید"
+          />
+        </div>
+        <div>
+          <label for="resume">دلیل قطع همکاری:</label>
+          <input list="resume" placeholder="لطفا انتخاب کنید" />
+          <datalist id="resume">
+            <option value="رفتار نامناسب کارفرما"></option>
+            <option value="دوری محل کار به منزل"></option>
+            <option value="اخراج بنده به دلیل بی‌نظمی"></option>
+            <option value="سختی کار"></option>
+          </datalist>
+        </div>
+        <div>
+          <textarea
+            name="details"
+            cols="30"
+            rows="10"
+            placeholder="اگر دلیل قطع همکاری شما بین گزینه‌ها نبود لطفا با ما در میان بگذارید."
+          ></textarea>
+        </div>
+      </fieldset>
+      <br/>
+      <fieldset>
+        <legend>مهارت‌ها</legend>
+        <label  id="maharat">افزودن مهارت‌ها
+          <div class="btn-circ-blu">
+            <span class="plus-sign">+</span>
+          </div>
+          <h2 id="h2"></h2>
+        </label>
+      </fieldset>
+      <br/>
+      <fieldset>
+        <legend>آخرین مقطع تحصیلی</legend>
+        <input list="section" name="section" placeholder="لطفا انتخاب کنید" />
+        <datalist id="section">
+          <option value="زیر دیپلم"></option>
+          <option value="دیپلم"></option>
+          <option value="کاردانی"></option>
+          <option value="کارشناسی"></option>
+          <option value="کارشناسی ارشد"></option>
+          <option value="دکتری"></option>
+          <option value="فوق دکتری"></option>
+        </datalist>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>مشخصات دو نفر از بستگان</legend>
+        <div>
+          <label for="name">نام و نام خانوادگی: </label>
+          <input name="name" />
+          <label for="relation">نسبت: </label>
+          <input name="relation" />
+          <label for="num">شماره همراه: </label>
+          <input name="num" />
+        </div>
+        <div>
+          <label for="name">نام و نام خانوادگی: </label>
+          <input name="name" />
+          <label for="relation">نسبت: </label>
+          <input name="relation" />
+          <label for="num">شماره همراه: </label>
+          <input name="num" />
+        </div>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>آدرس محل سکونت</legend>
+        <textarea rows="5" cols="45"> </textarea>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>مبلغ پیشنهادی حقوق درخواستی</legend>
+        <input list="salary" name="salary" placeholder="لطفا انتخاب کنید" />
+        <datalist id="salary">
+          <option value="زیر 5میلیون تومان"></option>
+          <option value="5میلیون تومان"></option>
+          <option value="5-10میلیون تومان"></option>
+          <option value="10-15میلیون تومان"></option>
+          <option value="15-20میلیون تومان"></option>
+          <option value="بیش از 20میلیون تومان"></option>
+        </datalist>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>توضیحات</legend>
+        <textarea rows="5" cols="45"> </textarea>
+      </fieldset>
+      <div>
+        <input type="submit" value="Save" />
+        <input type="reset" value="Reset" />
+        <button><a href="login.html">back</a></button>
+      </div>
+    </form>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/register.js"></script>
+  </body>
+</html>

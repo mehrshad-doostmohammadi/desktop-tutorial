@@ -1,0 +1,59 @@
+body {
+	direction:rtl;
+	font-family: tahoma;
+	background-color:rgb(231,230,228);
+}
+h1 {
+	text-align:center;
+}
+h2{
+	font-size: 14px;
+}
+fieldset {
+	display:inline-block;
+	margin-bottom:25px;
+}
+div {
+	margin-bottom:10px;
+}
+legend {
+	color:  rgb(53,124,147);
+}
+.style-skills {
+	width: 250px;
+}
+.btn-circ-blu {
+	width: 50px;
+	height: 50px;
+	background-color: #3498db;
+	border-radius: 50%;
+	display:flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	display: inline;
+  }
+  
+  .plus-sign {
+	color: #fff;
+	font-size: 20px;
+	font-weight: bold;
+
+  }
+  .btn-circ-red {
+	width: 50px;
+	height: 50px;
+	background-color: #dd3636;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	display: inline;
+  }
+  
+  .minus-sign {
+	color: #fff;
+	font-size: 27px;
+	font-weight: bold;
+  }
